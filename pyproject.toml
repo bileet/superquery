@@ -1,0 +1,38 @@
+[project]
+name = "superquery"
+version = "0.1.0"
+description = "Pluggable decision-model search over any database"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { email = "bilalbarina1@gmail.com" }
+]
+requires-python = ">=3.12"
+keywords = ["search", "sql", "pydantic", "pydantic-ai", "database", "decision-model"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Database",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
+dependencies = [
+    "pydantic-ai>=2.84.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/bileet/superquery"
+Repository = "https://github.com/bileet/superquery"
+Issues = "https://github.com/bileet/superquery/issues"
+
+[project.optional-dependencies]
+sqlalchemy = [
+    "sqlalchemy>=2.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.7,<0.12.0"]
+build-backend = "uv_build"
